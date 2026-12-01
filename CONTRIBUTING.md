@@ -1,6 +1,6 @@
 # Contributing to Q-MUON
 
-Contributors will propose changes to this repository after accepting the contributor agreement below, and each change is held to the engineering standard that follows. Q-MUON is not accepting outside contributions yet: the agreement and its acceptance mechanism need legal review before public contribution intake opens.
+Q-MUON is not accepting outside contributions yet. The contributor agreement and the way to accept it need legal review before contributions open. Once contributions open, each contributor accepts that agreement before proposing a change, and each change meets the engineering standard below.
 
 ## Contribution rights
 
@@ -13,7 +13,7 @@ A Developer Certificate of Origin is not a substitute for this agreement. Accept
 
 ## Engineering standard
 
-A contribution must preserve the repository's existing ownership boundaries and describe only what exists. Build and check it as [the build guide](docs/building.md) and [AGENTS.md](AGENTS.md) describe. Preserve third-party provenance and applicable notices.
+A contribution must preserve the repository's existing ownership boundaries and describe only what exists. Build and check it as [the build guide](docs/building.md) and [AGENTS.md](AGENTS.md) describe. Keep the recorded source and applicable notices of third-party material.
 
 ## Attribution
 
